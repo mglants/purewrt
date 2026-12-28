@@ -8,7 +8,7 @@ include $(TOPDIR)/rules.mk
 # target we build.
 
 PKG_NAME:=easytier
-PKG_VERSION:=2.6.4
+PKG_VERSION:=2.7.2
 PKG_RELEASE:=1
 
 # OpenWrt $(ARCH) → upstream release asset arch. Mirrors upstream
@@ -18,11 +18,11 @@ PKG_RELEASE:=1
 # One ET_HASH_<arch> line per asset, selected via ET_HASH_$(ET_ARCH):
 # the update-deps easytier job rewrites these lines with sed when bumping
 # PKG_VERSION — keep the `ET_HASH_<arch>:=<sha256>` shape machine-editable.
-ET_HASH_x86_64:=61b659eaedba658fa66fe47d17e1426cdd77e5d02fa15fed447bb4357c09dfd6
-ET_HASH_aarch64:=f533ec25a7ea714e09f645615012200278058525795cc3bb690ff011aec1a70f
-ET_HASH_arm:=6d2bd44507d7183a4fa9857ced8f89cb4eddc99cdfc8f8ddef5cc78f52caf2fd
-ET_HASH_mips:=3b4d084aa922a4b23f5d0167b9bb4966c1593f5184061f7ff075132a2207a260
-ET_HASH_mipsel:=7c93bcc9e9276f102b5299b0773941db7fd1d99ad04bac42b479a0d979ef5220
+ET_HASH_x86_64:=5778924eea15fc83f5019cbc26f578bb7d20e9e597c9306244d3561304b1329f
+ET_HASH_aarch64:=61e122eb92a778f8128629ebf4e606ba9f16adf1ca734e0b8a120cef0cd22234
+ET_HASH_arm:=a2976d4d70bc1813fb5af5f5d5c3b095f6a47e10b373224607c8f9f99cdc3684
+ET_HASH_mips:=4e50c314e50841475562c7e302cf006452d886bf65cbf98f0e54f83351b799f1
+ET_HASH_mipsel:=2d5d401a7ea6ff096fc25bf05d76738e82ee548a9e0c9475f269dc28915a45a2
 
 ET_ARCH:=$(ARCH)
 ET_HASH:=$(ET_HASH_$(ET_ARCH))
